@@ -1,0 +1,10 @@
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.Form1.resources
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.Properties.Resources.resources
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.csproj.GenerateResource.cache
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\TicTacToeSwitch\bin\Debug\TicTacToeSwitch.exe.config
+C:\Users\USER\Desktop\TicTacToeSwitch\bin\Debug\TicTacToeSwitch.exe
+C:\Users\USER\Desktop\TicTacToeSwitch\bin\Debug\TicTacToeSwitch.pdb
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.exe
+C:\Users\USER\Desktop\TicTacToeSwitch\obj\Debug\TicTacToeSwitch.pdb
